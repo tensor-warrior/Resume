@@ -1,0 +1,191 @@
+%-------------------------
+% Resume in LaTeX
+% Author : Gulshan Mishra
+% Template Source: Jake Gutierrez (MIT License)
+%------------------------
+
+% \documentclass[letterpaper,11pt]{article}
+\documentclass[a4paper,11pt]{article}
+\usepackage[paperheight=320mm, paperwidth=210mm, margin=25mm]{geometry}
+
+\usepackage{setspace}
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+%----------FONT OPTIONS----------
+% Uncomment if you want a modern sans-serif font
+% \usepackage[sfdefault]{roboto}
+% \usepackage[sfdefault]{noto-sans}
+% \usepackage[default]{sourcesanspro}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-0.5in}
+\addtolength{\textheight}{1in}
+
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure ATS readability
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small #3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=0.2in]}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\begin{document}
+\setstretch{1.2}
+
+%----------HEADING----------
+\begin{center}
+    \textbf{\Huge \scshape Gulshan Mishra} \\ \vspace{3pt}
+    \small +91-8102144881 $|$ \href{mailto:mishra.gulshan00@gmail.com}{mishra.gulshan00@gmail.com} $|$ 
+    \href{https://linkedin.com/in/gulshan-mishra}{linkedin.com/in/gulshan-mishra} $|$
+    Madhubani, Bihar, India
+\end{center}
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Marsh McLennan}{Mar 2026 -- Present}
+      {Principal Engineer - Data Science}{Mumbai, India}
+      \resumeItemListStart
+\resumeItem{Migrated Pandas codebases to Pandas API on PySpark, enabling distributed execution with no code changes.}
+        \resumeItem{Standardized environments by implementing mirrored dev/prod environments and a rigorous schema hierarchy.}
+        \resumeItem{Transitioned unoptimized notebooks into reliable, production-ready pipelines using Databricks Lakeflow jobs.}
+        \resumeItem{Enforced best practices via Databricks training sessions and detailed PR reviews.}
+        \resumeItem{Developed LLM chatbot to automate context-aware email draft responses based on historical client interactions.}
+        \resumeItem{Delivered high-impact engineering improvements and maintained stakeholder alignment}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Deloitte USI}{Nov 2023 -- Mar 2026}
+      {Data Engineer}{Mumbai, India}
+      \resumeItemListStart
+        \resumeItem{\textbf{Project 1: ETL Modernization \& GCP Migration}}
+        \resumeItemListStart
+            \resumeItem{Migrated legacy ETL workflows from Talend Cloud to Apache Airflow and Python’s \texttt{petl}.}
+            \resumeItem{Transitioned storage from Cloud SQL to BigQuery, improving query speed and scalability.}
+            \resumeItem{Utilized Deloitte’s in-house GenAI accelerators to cut migration timelines by \textbf{40\%}.}
+            \resumeItem{Delivered \textbf{4x faster ETL runs} (up to 10x) and \textbf{20\% cost savings} on cloud.}
+        \resumeItemListEnd
+        \resumeItem{\textbf{Project 2: GCP Data Pipeline Management}}
+        \resumeItemListStart
+            \resumeItem{Monitored and optimized GKE, BigQuery, Composer, and Cloud SQL environments.}
+            \resumeItem{Proactively resolved pipeline failures, ensuring \textbf{95\% data availability.}}
+        \resumeItemListEnd
+        \resumeItem{\textbf{Project 3: LLM-Powered Data Agent}}
+        \resumeItemListStart
+            \resumeItem{Developed a Flask-based web app (HTML/JS/Bootstrap) enabling \textbf{chat-to-SQL} powered data querying.}
+            \resumeItem{Created agents using open-source LLMs + LangChain to query \textbf{10+ SQL databases and large CSVs}.}
+            \resumeItem{Established Git/GitHub workflows, driving seamless collaboration across a team of \textbf{10+ engineers}.}
+        \resumeItemListEnd
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Medbikri Technologies}{Jun 2022 -- Aug 2022}
+      {Data Science Intern}{Remote}
+      \resumeItemListStart
+        \resumeItem{\textit{Python, FastAPI, Pandas, Docker, Keras, OpenCV}}
+        \resumeItem{Improved OCR accuracy in mobile app by fixing merged table-header recognition issues.}
+        \resumeItem{Built a CV model to remove pen marks from bill images, enhancing OCR input quality.}
+        \resumeItem{Trained a segmentation model (IoU: 0.6) for bill-background separation.}
+        \resumeItem{Resolved critical OCR bugs (e.g., inflated medicine quantity detection).}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {CARE Risk Solutions}{Jun 2020 -- Sep 2020}
+      {Data Science Intern}{Mumbai, India}
+      \resumeItemListStart
+        \resumeItem{\textit{Python, Keras, OpenCV, Tesseract OCR}}
+        \resumeItem{Developed OCR pipeline to extract details from Aadhar card scans.}
+        \resumeItem{Implemented preprocessing (detection, dewarping, enhancement) and postprocessing (cleaning, formatting).}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+%-----------TECHNICAL SKILLS-----------
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Programming Languages}{: Python, SQL (PostgreSQL, BigQuery), JavaScript, HTML, Bootstrap} \\
+     \textbf{Data Engineering \& Big Data}{: PySpark, Apache Airflow, PETL, Talend ETL, Databricks} \\
+     \textbf{Databases \& Warehousing}{: Google BigQuery, PostgreSQL, MySQL} \\
+     \textbf{Cloud Platforms \& DevOps}{: Google Cloud Platform (GCP), Docker, Kubernetes} \\
+     \textbf{Data Science \& ML Libraries}{: Pandas, Scikit-learn, Keras, OpenCV, Tableau} \\
+     \textbf{Developer Tools}{: Git, GitHub, Flask, FastAPI}
+    }}
+ \end{itemize}
+
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {National Institute of Technology, Agartala}{2019 -- 2023}
+      {B.Tech in Chemical Engineering \textbf{(CGPA: 7.97/10)}}{Agartala, India}
+    \resumeSubheading
+      {Mother Teresa Vidyapeeth (CBSE)}{2016 -- 2018}
+      {Senior Secondary in PCM \textbf{(80.8\%)}}{Muzaffarpur, India}
+  \resumeSubHeadingListEnd
+
+%-------------------------------------------
+\end{document}
